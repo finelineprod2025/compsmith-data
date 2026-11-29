@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 36,
+  "_version": 37,
   "_categories": [
     "colors",
     "shape_layers",
@@ -429,15 +429,6 @@
         "error": "Markdown backticks inside the code string break JSON.parse() on the response envelope, causing the raw JSON to be displayed instead of the rendered script.",
         "note": "The code value in the response JSON must be pure JavaScript. No backticks, no markdown fences, no language tags.",
         "source": "session:02.md-2026-06-06"
-      },
-      {
-        "id": "emit-complete-executable-iife-with-result",
-        "title": "Return a complete executable script",
-        "wrong": "The generated script was truncated or syntactically incomplete, often ending inside an escaped string, so the IIFE never completed and returned a result.",
-        "right": "Emit one complete ExtendScript IIFE with balanced quotes, braces, parentheses, and comments. The final evaluated expression must be the IIFE call, and every success, validation, and catch path must return JSON.stringify(...).",
-        "error": "Script returned no result",
-        "note": "Before returning code, verify that it is not cut off, has balanced delimiters, contains the closing })(), and produces a string result on every execution path.",
-        "source": "admin-approved:2026-06-17"
       }
     ]
   },
@@ -560,6 +551,20 @@
         "error": "Script returned no result. Make sure After Effects is open.",
         "note": "The IIFE was never closed and no string was returned, so the host saw no result. Every code path (success, guard, and catch) must return a complete JSON.stringify(...) string, and the function must end with })(); — ES3 has no template literals, so build messages with normal string concatenation and properly escaped quotes.",
         "source": "admin-approved:2026-06-09"
+      }
+    },
+    {
+      "category": "output_format",
+      "disabled_at": "2026-11-29T01:27:53.331Z",
+      "reason": "Cut-off answer, not a scripting mistake (review 2026-11-25, D5-06)",
+      "rule": {
+        "id": "emit-complete-executable-iife-with-result",
+        "title": "Return a complete executable script",
+        "wrong": "The generated script was truncated or syntactically incomplete, often ending inside an escaped string, so the IIFE never completed and returned a result.",
+        "right": "Emit one complete ExtendScript IIFE with balanced quotes, braces, parentheses, and comments. The final evaluated expression must be the IIFE call, and every success, validation, and catch path must return JSON.stringify(...).",
+        "error": "Script returned no result",
+        "note": "Before returning code, verify that it is not cut off, has balanced delimiters, contains the closing })(), and produces a string result on every execution path.",
+        "source": "admin-approved:2026-06-17"
       }
     }
   ]
