@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
-  "_updated": "2026-06",
-  "_version": 31,
+  "_updated": "2026-11",
+  "_version": 32,
   "_categories": [
     "colors",
     "shape_layers",
@@ -337,15 +337,6 @@
         "error": "After Effects error: Can not add a property with name Ã",
         "note": "The Gradient Ramp effect's internal match name is \"ADBE Ramp\", not \"ADBE Gradient Ramp\"; addProperty must receive the exact match name or it throws. Always verify match names against the AE match name reference rather than guessing from the UI display name.",
         "source": "admin-approved:2026-06-08"
-      },
-      {
-        "id": "gradient-ramp-matchname-2",
-        "title": "Use the correct match name when adding the Gradient Ramp effect",
-        "wrong": "layer.property(\"ADBE Effect Parade\").addProperty(\"ADBE Gradient Ramp\");",
-        "right": "layer.property(\"ADBE Effect Parade\").addProperty(\"ADBE Ramp\");",
-        "error": "After Effects error: Can not add a property with name Ã",
-        "note": "The Gradient Ramp effect's internal match name is \"ADBE Ramp\", not \"ADBE Gradient Ramp\"; addProperty must receive the exact match name or it throws. Always verify match names against the AE match name reference rather than guessing from the UI display name.",
-        "source": "admin-approved:2026-06-08"
       }
     ]
   },
@@ -535,5 +526,21 @@
       }
     ],
     "_always_inject": true
-  }
+  },
+  "_disabled": [
+    {
+      "category": "effects",
+      "disabled_at": "2026-11-29T01:27:21.585Z",
+      "reason": "Exact duplicate of gradient-ramp-matchname (review 2026-11-25, D4-03)",
+      "rule": {
+        "id": "gradient-ramp-matchname-2",
+        "title": "Use the correct match name when adding the Gradient Ramp effect",
+        "wrong": "layer.property(\"ADBE Effect Parade\").addProperty(\"ADBE Gradient Ramp\");",
+        "right": "layer.property(\"ADBE Effect Parade\").addProperty(\"ADBE Ramp\");",
+        "error": "After Effects error: Can not add a property with name Ã",
+        "note": "The Gradient Ramp effect's internal match name is \"ADBE Ramp\", not \"ADBE Gradient Ramp\"; addProperty must receive the exact match name or it throws. Always verify match names against the AE match name reference rather than guessing from the UI display name.",
+        "source": "admin-approved:2026-06-08"
+      }
+    }
+  ]
 }
