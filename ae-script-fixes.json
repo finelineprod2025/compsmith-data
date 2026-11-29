@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 41,
+  "_version": 42,
   "_categories": [
     "colors",
     "shape_layers",
@@ -36,12 +36,13 @@
       },
       {
         "id": "fill-color-rgb-only",
-        "title": "Fill color setValue() takes [R,G,B] Ã",
+        "title": "Fill color setValue() takes [R,G,B], not [R,G,B,A]",
         "wrong": "fill.property('ADBE Vector Fill Color').setValue([1, 1, 0.8, 1])",
         "right": "fill.property('ADBE Vector Fill Color').setValue([1, 1, 0.8])",
         "error": "Possible silent wrong color or type error depending on AE version.",
         "note": "Shape layer fill color properties also expect 3-element RGB arrays.",
-        "source": "observed-pattern"
+        "source": "observed-pattern",
+        "updated": "2026-11-29"
       }
     ]
   },
