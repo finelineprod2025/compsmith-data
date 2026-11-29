@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 45,
+  "_version": 46,
   "_categories": [
     "colors",
     "shape_layers",
@@ -371,8 +371,9 @@
         "wrong": "var prop=null; try{prop=layer.property('Effects').property('Blur').property('Blurriness');}catch(e){}",
         "right": "var fx=layer.property('ADBE Effect Parade'); var blur=fx ? fx.property('Blur') : null; var prop=blur ? blur.property('Blurriness') : null; if(prop) prop.setValue(20);",
         "error": "try/catch swallows useful error info and masks real bugs.",
-        "note": "AE properties return null on incompatible types Ã",
-        "source": "system-prompt-observed"
+        "note": "AE properties return null on incompatible types, so a null check is enough and real errors stay visible.",
+        "source": "system-prompt-observed",
+        "updated": "2026-11-29"
       },
       {
         "id": "create-comp-when-none-active",
