@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 43,
+  "_version": 44,
   "_categories": [
     "colors",
     "shape_layers",
@@ -134,8 +134,9 @@
         "wrong": "var repPos = shapeLayer.property(\"ADBE Root Vectors Group\").property(\"ADBE Vector Transform Group\").property(\"Repeater A Position\");",
         "right": "var contents = shapeLayer.property(\"ADBE Root Vectors Group\");\nvar repeater = contents.addProperty(\"ADBE Vector Filter - Repeater\");\nvar repTransform = repeater.property(\"ADBE Vector Repeater Transform\");\nvar repPos = repTransform.property(\"ADBE Vector Repeater Position\");",
         "error": "Could not access Repeater A Position.",
-        "note": "Repeater Position lives under the Repeater operator's own transform group (\"ADBE Vector Repeater Transform\" Ã",
-        "source": "admin-approved:2026-06-08"
+        "note": "Repeater Position lives under the Repeater operator's own transform group (\"ADBE Vector Repeater Transform\"), not under the shape group's \"ADBE Vector Transform Group\".",
+        "source": "admin-approved:2026-06-08",
+        "updated": "2026-11-29"
       },
       {
         "id": "repeater-transform-position-matchname",
