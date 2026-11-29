@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 32,
+  "_version": 33,
   "_categories": [
     "colors",
     "shape_layers",
@@ -98,15 +98,6 @@
     ],
     "_description": "Shape layer creation and property access rules",
     "rules": [
-      {
-        "id": "repeater-pos-not-position",
-        "title": "Repeater transform property is 'ADBE Vector Repeater Pos' not 'ADBE Vector Repeater Position'",
-        "wrong": "rep.property('ADBE Vector Repeater Transform').property('ADBE Vector Repeater Position')",
-        "right": "var rt=rep.property('ADBE Vector Repeater Transform'); var rp=rt ? rt.property('ADBE Vector Repeater Pos') : null; if(rp) rp.setValue([50,0]);",
-        "error": "Returns null silently or throws Ã",
-        "note": "The correct internal name is 'Pos', not 'Position'. Always null-guard the result.",
-        "source": "system-prompt-observed"
-      },
       {
         "id": "shape-root-null-guard",
         "title": "Always null-guard ADBE Root Vectors Group before use",
@@ -540,6 +531,20 @@
         "error": "After Effects error: Can not add a property with name Ã",
         "note": "The Gradient Ramp effect's internal match name is \"ADBE Ramp\", not \"ADBE Gradient Ramp\"; addProperty must receive the exact match name or it throws. Always verify match names against the AE match name reference rather than guessing from the UI display name.",
         "source": "admin-approved:2026-06-08"
+      }
+    },
+    {
+      "category": "shape_layers",
+      "disabled_at": "2026-11-29T01:27:33.308Z",
+      "reason": "Teaches the wrong match name; repeater-transform-position-matchname is the right one (review 2026-11-25, D4-03)",
+      "rule": {
+        "id": "repeater-pos-not-position",
+        "title": "Repeater transform property is 'ADBE Vector Repeater Pos' not 'ADBE Vector Repeater Position'",
+        "wrong": "rep.property('ADBE Vector Repeater Transform').property('ADBE Vector Repeater Position')",
+        "right": "var rt=rep.property('ADBE Vector Repeater Transform'); var rp=rt ? rt.property('ADBE Vector Repeater Pos') : null; if(rp) rp.setValue([50,0]);",
+        "error": "Returns null silently or throws Ã",
+        "note": "The correct internal name is 'Pos', not 'Position'. Always null-guard the result.",
+        "source": "system-prompt-observed"
       }
     }
   ]
