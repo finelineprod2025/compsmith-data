@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 37,
+  "_version": 38,
   "_categories": [
     "colors",
     "shape_layers",
@@ -444,15 +444,6 @@
     "_description": "Universal IIFE structure and return value rules",
     "rules": [
       {
-        "id": "complete-iife-and-return-result",
-        "title": "Always close the IIFE and return a serialized result string",
-        "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\\",
-        "right": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ... work ...\n    return JSON.stringify({success:true,count:n});\n  }catch(e){\n    return JSON.stringify({success:false,message:String(e)});\n  }\n})();",
-        "error": "Script returned no result. Make sure After Effects is open.",
-        "note": "The script was truncated mid-string (unterminated string literal and unclosed IIFE), so AE evaluated nothing and got no return value. Ensure every generated script is syntactically complete: terminate all string literals, close all braces/parens, and end the IIFE with })(); so its last evaluated expression returns a JSON string.",
-        "source": "admin-approved:2026-06-08"
-      },
-      {
         "id": "iife-must-return-string-result",
         "title": "Top-level IIFE must always return a string result so the host receives output",
         "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ... main logic, but no final return on success path\n  }catch(e){}\n})();",
@@ -565,6 +556,20 @@
         "error": "Script returned no result",
         "note": "Before returning code, verify that it is not cut off, has balanced delimiters, contains the closing })(), and produces a string result on every execution path.",
         "source": "admin-approved:2026-06-17"
+      }
+    },
+    {
+      "category": "general",
+      "disabled_at": "2026-11-29T01:27:58.371Z",
+      "reason": "Cut-off answer, not a scripting mistake (review 2026-11-25, D5-06)",
+      "rule": {
+        "id": "complete-iife-and-return-result",
+        "title": "Always close the IIFE and return a serialized result string",
+        "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\\",
+        "right": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ... work ...\n    return JSON.stringify({success:true,count:n});\n  }catch(e){\n    return JSON.stringify({success:false,message:String(e)});\n  }\n})();",
+        "error": "Script returned no result. Make sure After Effects is open.",
+        "note": "The script was truncated mid-string (unterminated string literal and unclosed IIFE), so AE evaluated nothing and got no return value. Ensure every generated script is syntactically complete: terminate all string literals, close all braces/parens, and end the IIFE with })(); so its last evaluated expression returns a JSON string.",
+        "source": "admin-approved:2026-06-08"
       }
     }
   ]
