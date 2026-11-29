@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 33,
+  "_version": 34,
   "_categories": [
     "colors",
     "shape_layers",
@@ -431,15 +431,6 @@
         "source": "session:02.md-2026-06-06"
       },
       {
-        "id": "complete-iife-return-json",
-        "title": "Always close the IIFE and return a final JSON string as the last evaluated expression",
-        "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.",
-        "right": "(function(){\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ...work...\n    return JSON.stringify({success:true});\n  }catch(e){\n    return JSON.stringify({success:false,message:String(e)});\n  }\n})();",
-        "error": "Script returned no result. Make sure After Effects is open.",
-        "note": "The script was truncated mid-string so the IIFE was never closed or invoked, leaving no final evaluated value for the host to read. In ES3 there is no last-statement implicit return, so every code path must explicitly return a complete, properly quoted JSON string and the wrapper must end with `})();`.",
-        "source": "admin-approved:2026-06-08"
-      },
-      {
         "id": "no-unterminated-string-literal-02",
         "title": "Never break a JS string literal across lines with a backslash-newline; close strings and return a complete result",
         "wrong": "return JSON.stringify({success:false,message:\"No project open.\\",
@@ -545,6 +536,20 @@
         "error": "Returns null silently or throws Ã",
         "note": "The correct internal name is 'Pos', not 'Position'. Always null-guard the result.",
         "source": "system-prompt-observed"
+      }
+    },
+    {
+      "category": "output_format",
+      "disabled_at": "2026-11-29T01:27:38.222Z",
+      "reason": "Cut-off answer, not a scripting mistake (review 2026-11-25, D5-06)",
+      "rule": {
+        "id": "complete-iife-return-json",
+        "title": "Always close the IIFE and return a final JSON string as the last evaluated expression",
+        "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.",
+        "right": "(function(){\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ...work...\n    return JSON.stringify({success:true});\n  }catch(e){\n    return JSON.stringify({success:false,message:String(e)});\n  }\n})();",
+        "error": "Script returned no result. Make sure After Effects is open.",
+        "note": "The script was truncated mid-string so the IIFE was never closed or invoked, leaving no final evaluated value for the host to read. In ES3 there is no last-statement implicit return, so every code path must explicitly return a complete, properly quoted JSON string and the wrapper must end with `})();`.",
+        "source": "admin-approved:2026-06-08"
       }
     }
   ]
