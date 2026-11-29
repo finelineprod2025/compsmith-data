@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 39,
+  "_version": 40,
   "_categories": [
     "colors",
     "shape_layers",
@@ -451,15 +451,6 @@
         "error": "diag error entry",
         "note": "A script consisting only of a comment performs no work and provides no diagnostics, so it appears to fail with no meaningful output. Always emit a full, self-contained script with an undo group and a guard that the active item is a CompItem.",
         "source": "admin-approved:2026-06-08"
-      },
-      {
-        "id": "close-iife-and-return-result",
-        "title": "Always close the IIFE, try/catch, and return a final JSON result string",
-        "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\\\n    // ... script truncated, no closing of string/try/function",
-        "right": "(function(){\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ... build comp/layers ...\n    return JSON.stringify({success:true,message:\"Done.\"});\n  }catch(e){\n    return JSON.stringify({success:false,message:String(e)});\n  }\n})();",
-        "error": "Script returned no result — diagnosing…",
-        "note": "The script was truncated mid-string (an unterminated string literal inside JSON.stringify), so the function body, try/catch, and IIFE were never closed and nothing was returned. Always emit a complete, balanced IIFE that ends with `})();`, close every string and brace, and guarantee a `return JSON.stringify(...)` on every path (including the catch) so AE receives a result.",
-        "source": "admin-approved:2026-06-17"
       }
     ],
     "_always_inject": true
@@ -575,6 +566,20 @@
         "error": "Script returned no result. Make sure After Effects is open.",
         "note": "ExtendScript returns the value of the last evaluated expression; a self-invoked function's internal return value is discarded by the host. Assign the JSON string to an outer variable and put that variable as the final statement so a string is always returned on every code path, including catch.",
         "source": "admin-approved:2026-06-08"
+      }
+    },
+    {
+      "category": "general",
+      "disabled_at": "2026-11-29T01:28:08.502Z",
+      "reason": "Cut-off answer, not a scripting mistake (review 2026-11-25, D5-06)",
+      "rule": {
+        "id": "close-iife-and-return-result",
+        "title": "Always close the IIFE, try/catch, and return a final JSON result string",
+        "wrong": "(function(){\n  var n=0;\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\\\n    // ... script truncated, no closing of string/try/function",
+        "right": "(function(){\n  try{\n    if(!app.project) return JSON.stringify({success:false,message:\"No project open.\"});\n    // ... build comp/layers ...\n    return JSON.stringify({success:true,message:\"Done.\"});\n  }catch(e){\n    return JSON.stringify({success:false,message:String(e)});\n  }\n})();",
+        "error": "Script returned no result — diagnosing…",
+        "note": "The script was truncated mid-string (an unterminated string literal inside JSON.stringify), so the function body, try/catch, and IIFE were never closed and nothing was returned. Always emit a complete, balanced IIFE that ends with `})();`, close every string and brace, and guarantee a `return JSON.stringify(...)` on every path (including the catch) so AE receives a result.",
+        "source": "admin-approved:2026-06-17"
       }
     }
   ]
