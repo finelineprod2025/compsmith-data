@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 42,
+  "_version": 43,
   "_categories": [
     "colors",
     "shape_layers",
@@ -115,8 +115,9 @@
         "wrong": "var grp=root.addProperty('ADBE Vector Group'); grp.name='Rect 1';",
         "right": "var grp=root.addProperty('ADBE Vector Group'); if(!grp) return JSON.stringify({success:false,message:'Could not create shape group.'}); grp.name='Rect 1';",
         "error": "TypeError: Cannot set property 'name' of null",
-        "note": "addProperty() can return null Ã",
-        "source": "system-prompt-observed"
+        "note": "addProperty() can return null, so check the result before using it.",
+        "source": "system-prompt-observed",
+        "updated": "2026-11-29"
       },
       {
         "id": "polystar-outer-roundness-matchname",
