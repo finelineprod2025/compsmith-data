@@ -1,7 +1,7 @@
 {
   "_comment": "CompSmith AE script error knowledge base. Categories are injected selectively based on the user request keywords. Add new entries after reproducing and fixing the error in AE.",
   "_updated": "2026-11",
-  "_version": 40,
+  "_version": 41,
   "_categories": [
     "colors",
     "shape_layers",
@@ -26,12 +26,13 @@
     "rules": [
       {
         "id": "addSolid-rgb-only",
-        "title": "addSolid() takes [R,G,B] only Ã",
+        "title": "addSolid() takes [R,G,B] only, not [R,G,B,A]",
         "wrong": "comp.layers.addSolid([0.1, 0.4, 0.45, 1], ...)",
         "right": "comp.layers.addSolid([0.1, 0.4, 0.45], ...)",
         "error": "After Effects error: Color Array does not have 3 values.",
-        "note": "AE color arrays for addSolid are always 3-element RGB (0Ã",
-        "source": "session:01.md-2026-06-06"
+        "note": "AE color arrays for addSolid are always 3-element RGB (0 to 1 each), with no alpha value.",
+        "source": "session:01.md-2026-06-06",
+        "updated": "2026-11-29"
       },
       {
         "id": "fill-color-rgb-only",
