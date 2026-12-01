@@ -1,6 +1,6 @@
 {
   "_comment": "Public CompSmith model recommendations, read by every Forge panel at its start (about 24 to 48 h to reach one). 'best', 'value', 'fast' = tiers worked out daily by rule from the coding leaderboard and the price; the providers block's 'models' = what an editor can choose, 'premium' = chosen models only (Auto never picks them); _meta = when and from what the list was made. Contract: docs/model-feed-contract-2026-11-12.md.",
-  "_updated": "2026-11",
+  "_updated": "2026-12",
   "providers": {
     "openrouter": {
       "name": "CompSmith",
@@ -69,7 +69,7 @@
       "google/gemini-4-hydrogen",
       "openai/gpt-6.1-terra",
       "moonshotai/kimi-k3.1-pro",
-      "google/gemini-4-argon",
+      "openai/gpt-6-sol",
       "deepseek/deepseek-v4.1-flash",
       "x-ai/grok-4.7",
       "anthropic/claude-haiku-5.5",
@@ -86,11 +86,11 @@
       "thinkingmachines/inkling-2-small",
       "xiaomi/mimo-v2.6-flash",
       "mistralai/mistral-nemo",
-      "google/gemma-3-4b-it",
       "mistralai/mistral-small-24b-instruct-2501",
+      "google/gemma-3-4b-it",
       "qwen/qwen3.7-flash",
-      "qwen/qwen3.5-9b",
       "mistralai/ministral-3b-2512",
+      "qwen/qwen3.5-9b",
       "qwen/qwen3.5-flash-02-23"
     ]
   },
@@ -394,16 +394,12 @@
       "o": 0.6468
     },
     "deepseek-v4-pro": {
-      "i": 0.7877,
-      "o": 1.5687
+      "i": 0.7539,
+      "o": 1.5228
     },
     "deepseek-v4.1-flash": {
       "i": 0.051,
       "o": 0.567
-    },
-    "gemini-2.5-flash": {
-      "i": 0.3,
-      "o": 2.5
     },
     "gemini-2.5-flash-lite": {
       "i": 0.1,
@@ -450,12 +446,12 @@
       "o": 4.125
     },
     "gemini-4-argon": {
-      "i": 2.0,
-      "o": 10.0
+      "i": 4.0,
+      "o": 20.0
     },
     "gemini-4-carbon": {
-      "i": 2.0,
-      "o": 10.0
+      "i": 4.0,
+      "o": 20.0
     },
     "gemini-4-hydrogen": {
       "i": 1.5,
@@ -475,15 +471,15 @@
     },
     "gemma-3-27b-it": {
       "i": 0.08,
-      "o": 0.16
+      "o": 0.45
     },
     "gemma-3-4b-it": {
-      "i": 0.04,
-      "o": 0.05
+      "i": 0.05,
+      "o": 0.1
     },
     "gemma-4-26b-a4b-it": {
-      "i": 0.09,
-      "o": 0.3
+      "i": 0.0765,
+      "o": 0.255
     },
     "gemma-4-31b-it": {
       "i": 0.2,
@@ -734,12 +730,12 @@
       "o": 1.2
     },
     "gpt-5.6-sol": {
-      "i": 4.0,
-      "o": 20.0
+      "i": 5.0,
+      "o": 30.0
     },
     "gpt-5.6-sol-pro": {
-      "i": 4.0,
-      "o": 20.0
+      "i": 5.0,
+      "o": 30.0
     },
     "gpt-5.6-terra": {
       "i": 2.0,
@@ -814,12 +810,12 @@
       "o": 0.25
     },
     "gpt-oss-20b": {
-      "i": 0.075,
-      "o": 0.3
+      "i": 0.17,
+      "o": 0.36
     },
     "gpt-oss-safeguard-20b": {
-      "i": 0.075,
-      "o": 0.3
+      "i": 0.17,
+      "o": 0.36
     },
     "o3": {
       "i": 2.0,
@@ -914,8 +910,8 @@
       "o": 3.6
     },
     "qwen3.5-9b": {
-      "i": 0.079,
-      "o": 0.116
+      "i": 0.085,
+      "o": 0.125
     },
     "qwen3.5-flash-02-23": {
       "i": 0.065,
@@ -986,7 +982,7 @@
       "o": 4.275
     },
     "beam-1.0-501b-a23b": {
-      "i": 0.3,
+      "i": 0.25,
       "o": 1.0
     },
     "step-3.7-flash": {
@@ -1135,7 +1131,7 @@
     },
     "glm-5.2": {
       "i": 0.007,
-      "o": 6.8
+      "o": 5.8
     },
     "glm-5.3": {
       "i": 0.0699,
@@ -1164,42 +1160,42 @@
   },
   "_meta": {
     "leaderboard_date": "2026-11-23",
-    "models_fetched_at": "2026-11-30T16:56:16Z",
+    "models_fetched_at": "2026-12-01T23:53:38Z",
     "leaving": {
       "best": {
-        "qwen/qwen4-max": 1,
-        "openai/gpt-6.1-sol": 1
+        "qwen/qwen4-max": 2,
+        "openai/gpt-6.1-sol": 2
       },
       "value": {
-        "anthropic/claude-haiku-5.5": 1,
-        "qwen/qwen3.8-27b": 1,
-        "google/gemini-3.8-flash": 1,
-        "deepseek/deepseek-v4-flash": 1,
-        "openai/gpt-6-luna": 1,
-        "google/gemini-3.6-flash": 1,
-        "deepseek/deepseek-v4-pro": 1,
-        "qwen/qwen3.6-plus": 1
+        "anthropic/claude-haiku-5.5": 2,
+        "qwen/qwen3.8-27b": 2,
+        "google/gemini-3.8-flash": 2,
+        "deepseek/deepseek-v4-flash": 2,
+        "openai/gpt-6-luna": 2,
+        "google/gemini-3.6-flash": 2,
+        "deepseek/deepseek-v4-pro": 2,
+        "qwen/qwen3.6-plus": 2
       },
       "fast": {
-        "mistralai/mistral-nemo": 1,
-        "qwen/qwen3.7-flash": 1,
-        "google/gemma-3-4b-it": 1,
-        "mistralai/mistral-small-24b-instruct-2501": 1,
-        "mistralai/ministral-3b-2512": 1,
-        "qwen/qwen3.5-flash-02-23": 1,
-        "qwen/qwen3.5-9b": 1
+        "mistralai/mistral-nemo": 2,
+        "google/gemma-3-4b-it": 2,
+        "mistralai/mistral-small-24b-instruct-2501": 2,
+        "qwen/qwen3.7-flash": 2,
+        "qwen/qwen3.5-9b": 2,
+        "mistralai/ministral-3b-2512": 2,
+        "qwen/qwen3.5-flash-02-23": 2
       }
     },
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-11-30T16:56:17Z",
-    "run_id": "46467516645",
+    "generated_at": "2026-12-01T23:53:39Z",
+    "run_id": "46773959539",
     "counts": {
       "best": 8,
       "value": 14,
       "fast": 10,
       "rank": 200,
-      "price": 216,
+      "price": 215,
       "selectable": 4,
       "premium": 0
     }
