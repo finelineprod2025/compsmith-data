@@ -378,8 +378,8 @@
       "o": 10.0
     },
     "deepseek-chat": {
-      "i": 0.2574,
-      "o": 1.0287
+      "i": 0.32,
+      "o": 0.89
     },
     "deepseek-chat-v3-0324": {
       "i": 0.25,
@@ -411,7 +411,7 @@
     },
     "deepseek-v4-pro": {
       "i": 0.89,
-      "o": 1.585
+      "o": 1.5069
     },
     "deepseek-v4.1-flash": {
       "i": 0.0503,
@@ -565,10 +565,6 @@
       "i": 0.3,
       "o": 0.9
     },
-    "devstral-2512": {
-      "i": 0.4,
-      "o": 2.0
-    },
     "ministral-14b-2512": {
       "i": 0.2,
       "o": 0.2
@@ -581,9 +577,9 @@
       "i": 0.15,
       "o": 0.15
     },
-    "mistral-large": {
-      "i": 2.0,
-      "o": 6.0
+    "mistral-large-2512": {
+      "i": 0.5,
+      "o": 1.5
     },
     "mistral-large-4-0": {
       "i": 0.7,
@@ -596,10 +592,6 @@
     "mistral-nemo": {
       "i": 0.029,
       "o": 0.03
-    },
-    "mistral-saba": {
-      "i": 0.2,
-      "o": 0.6
     },
     "mistral-small-24b-instruct-2501": {
       "i": 0.05,
@@ -616,10 +608,6 @@
     "mistral-small-3.2-24b-instruct": {
       "i": 0.075,
       "o": 0.2
-    },
-    "mixtral-8x22b-instruct": {
-      "i": 2.0,
-      "o": 6.0
     },
     "pixtral-large-2502": {
       "i": 2.0,
@@ -647,19 +635,7 @@
     },
     "kimi-k3.1-pro": {
       "i": 0.253,
-      "o": 8.8
-    },
-    "gpt-3.5-turbo-0613": {
-      "i": 1.0,
-      "o": 2.0
-    },
-    "gpt-3.5-turbo-16k": {
-      "i": 3.0,
-      "o": 4.0
-    },
-    "gpt-4": {
-      "i": 30.0,
-      "o": 60.0
+      "o": 8.1
     },
     "gpt-4.1": {
       "i": 2.0,
@@ -834,8 +810,8 @@
       "o": 0.36
     },
     "gpt-oss-20b": {
-      "i": 0.17,
-      "o": 0.36
+      "i": 0.03,
+      "o": 0.13
     },
     "gpt-oss-safeguard-20b": {
       "i": 0.17,
@@ -954,8 +930,8 @@
       "o": 2.0
     },
     "qwen3.6-35b-a3b": {
-      "i": 0.095,
-      "o": 0.71
+      "i": 0.119,
+      "o": 0.895
     },
     "qwen3.6-flash": {
       "i": 0.1875,
@@ -1192,18 +1168,18 @@
   },
   "_meta": {
     "leaderboard_date": "2026-12-04",
-    "models_fetched_at": "2026-12-05T14:22:55Z",
+    "models_fetched_at": "2026-12-06T14:25:46Z",
     "leaving": {},
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-12-05T14:22:56Z",
-    "run_id": "47530184762",
+    "generated_at": "2026-12-06T14:25:48Z",
+    "run_id": "47660766560",
     "counts": {
       "best": 8,
       "value": 14,
       "fast": 10,
       "rank": 204,
-      "price": 222,
+      "price": 216,
       "selectable": 4,
       "premium": 0
     }
