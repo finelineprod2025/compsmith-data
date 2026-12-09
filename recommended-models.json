@@ -56,21 +56,21 @@
   },
   "tiers": {
     "best": [
-      "anthropic/claude-opus-5.5",
       "anthropic/claude-fable-5.2",
+      "anthropic/claude-opus-5.5",
       "anthropic/claude-sonnet-5.5",
       "openai/gpt-6.2-astra",
       "openai/gpt-6-astra",
-      "google/gemini-4-carbon",
       "google/gemini-4-neon",
+      "google/gemini-4-carbon",
       "openai/gpt-6.2-sol"
     ],
     "value": [
-      "qwen/qwen4-max",
       "openai/gpt-6.1-sol",
+      "qwen/qwen4-max",
       "google/gemini-4-hydrogen",
-      "z-ai/glm-5.4",
       "openai/gpt-6.1-terra",
+      "z-ai/glm-5.4",
       "moonshotai/kimi-k3.1-pro",
       "openai/gpt-6-sol",
       "qwen/qwen3.8-max-0902",
@@ -84,84 +84,85 @@
     "fast": [
       "xiaomi/mimo-v2.6-pro",
       "z-ai/glm-5.3",
+      "baidu/ernie-5.5-flash-preview",
       "z-ai/glm-5.3-flash",
       "anthropic/claude-haiku-5.5",
       "qwen/qwen3.8-27b",
       "google/gemini-3.7-flash",
-      "meta/muse-ember",
-      "minimax/minimax-m3.1-flash",
       "google/gemini-3.8-flash",
-      "deepseek/deepseek-v4-flash"
+      "minimax/minimax-m3.1-flash",
+      "meta/muse-ember"
     ]
   },
   "rank": {
-    "claude-opus-5.5-max": 1818,
-    "claude-opus-5.5": 1818,
-    "claude-fable-5.2-xhigh": 1818,
-    "claude-fable-5.2": 1818,
+    "claude-fable-5.2-xhigh": 1817,
+    "claude-fable-5.2": 1817,
+    "claude-opus-5.5-max": 1817,
+    "claude-opus-5.5": 1817,
     "claude-sonnet-5.5-xhigh": 1772,
     "claude-sonnet-5.5": 1772,
-    "gpt-6.2-astra-max": 1771,
-    "gpt-6.2-astra": 1771,
-    "gpt-6-astra-max": 1763,
-    "gpt-6-astra": 1763,
-    "gemini-4-carbon-high": 1759,
-    "gemini-4-carbon": 1759,
+    "gpt-6.2-astra-max": 1769,
+    "gpt-6.2-astra": 1769,
+    "gpt-6-astra-max": 1764,
+    "gpt-6-astra": 1764,
     "gemini-4-neon-xhigh": 1759,
     "gemini-4-neon": 1759,
-    "gpt-6.2-sol-max": 1752,
-    "gpt-6.2-sol": 1752,
-    "qwen4-max-xhigh": 1749,
-    "qwen4-max": 1749,
+    "gemini-4-carbon-high": 1758,
+    "gemini-4-carbon": 1758,
+    "gpt-6.2-sol-max": 1753,
+    "gpt-6.2-sol": 1753,
     "gpt-6.1-sol-max": 1747,
     "gpt-6.1-sol": 1747,
-    "claude-fable-5.1-max": 1742,
-    "claude-fable-5.1": 1742,
-    "muse-wonder-full-max": 1724,
-    "claude-sonnet-5.5-high": 1713,
-    "gemini-4-hydrogen-xhigh": 1701,
-    "gemini-4-hydrogen": 1701,
+    "qwen4-max-xhigh": 1744,
+    "qwen4-max": 1744,
+    "claude-fable-5.1-max": 1741,
+    "claude-fable-5.1": 1741,
+    "muse-wonder-full-max": 1723,
+    "claude-sonnet-5.5-high": 1714,
+    "gemini-4-hydrogen-xhigh": 1700,
+    "gemini-4-hydrogen": 1700,
     "claude-opus-5-max": 1692,
     "claude-opus-5": 1692,
-    "glm-5.4-max": 1691,
-    "glm-5.4": 1691,
-    "gpt-6.1-terra-max": 1691,
-    "gpt-6.1-terra": 1691,
-    "gemini-4-argon-high": 1681,
-    "gemini-4-argon": 1681,
-    "kimi-k3.1-pro-max": 1681,
-    "kimi-k3.1-pro": 1681,
+    "gpt-6.1-terra-max": 1690,
+    "gpt-6.1-terra": 1690,
+    "glm-5.4-max": 1688,
+    "glm-5.4": 1688,
+    "gemini-4-argon-high": 1682,
+    "gemini-4-argon": 1682,
+    "kimi-k3.1-pro-max": 1680,
+    "kimi-k3.1-pro": 1680,
     "gpt-6-sol-max": 1674,
     "gpt-6-sol": 1674,
     "qwen3.8-max": 1671,
-    "qwen3.8-max-0902": 1670,
-    "deepseek-v4.1-flash-20261017-max": 1660,
-    "deepseek-v4.1-flash": 1660,
+    "qwen3.8-max-0902": 1669,
     "kimi-k3-max": 1660,
     "kimi-k3": 1660,
-    "hy4": 1657,
+    "deepseek-v4.1-flash-20261017-max": 1659,
+    "deepseek-v4.1-flash": 1659,
     "claude-opus-5-high": 1656,
+    "hy4": 1655,
     "muse-spark-1.3-max": 1651,
     "muse-spark-1.3": 1651,
     "muse-wonder-max": 1644,
     "muse-wonder": 1644,
-    "grok-4.7-xhigh": 1641,
-    "grok-4.7": 1641,
+    "muse-ember-1.1-max": 1642,
+    "grok-4.7-xhigh": 1640,
+    "grok-4.7": 1640,
     "inkling-2-small": 1640,
-    "mimo-v2.6-flash": 1638,
-    "qwen3.8-flash-next": 1625,
+    "mimo-v2.6-flash": 1636,
+    "mimo-v2.6-pro": 1625,
     "claude-fable-5-high": 1625,
     "claude-fable-5": 1625,
-    "mimo-v2.6-pro": 1624,
-    "glm-5.3-max": 1623,
-    "glm-5.3": 1623,
+    "qwen3.8-flash-next": 1625,
+    "glm-5.3-max": 1622,
+    "glm-5.3": 1622,
     "muse-spark-1.3-xhigh": 1619,
-    "grok-4.6-high": 1619,
-    "grok-4.6": 1619,
+    "grok-4.6-high": 1618,
+    "grok-4.6": 1618,
     "ergo": 1617,
     "gpt-5.6-sol-xhigh-codex-harness": 1616,
     "ernie-5.5-flash": 1613,
-    "glm-5.3-flash": 1613,
+    "glm-5.3-flash": 1612,
     "glm-5.2-max": 1608,
     "glm-5.2": 1608,
     "u2-flash": 1606,
@@ -170,21 +171,21 @@
     "qwen3.8-27b": 1590,
     "gemini-3.7-flash-high": 1589,
     "gemini-3.7-flash": 1589,
-    "muse-ember-max": 1584,
-    "muse-ember": 1584,
-    "minimax-m3.1-flash": 1584,
     "gemini-3.8-flash-high": 1584,
     "gemini-3.8-flash": 1584,
+    "minimax-m3.1-flash": 1584,
+    "muse-ember-max": 1583,
+    "muse-ember": 1583,
     "deepseek-v4-flash-high": 1582,
     "deepseek-v4-flash": 1582,
-    "deepseek-v4-pro-high": 1581,
+    "deepseek-v4-pro-high": 1582,
     "gpt-6-luna-max": 1578,
     "gpt-6-luna": 1578,
-    "step-5-preview-high": 1572,
-    "step-5": 1572,
-    "mistral-large-4": 1570,
+    "step-5-preview-high": 1574,
+    "step-5": 1574,
+    "mistral-large-4": 1569,
     "qwen4-35b-a3b": 1563,
-    "inkling-2-mini": 1560,
+    "inkling-2-mini": 1559,
     "claude-opus-4.7-high": 1557,
     "claude-opus-4.7": 1557,
     "claude-opus-4.8-high": 1555,
@@ -199,12 +200,12 @@
     "gemini-3.6-flash": 1538,
     "muse-spark-1.2-xhigh": 1533,
     "muse-spark-1.2": 1533,
+    "muse-spark-open-max": 1524,
+    "muse-spark-open": 1524,
     "claude-sonnet-4.6": 1522,
-    "muse-spark-open-max": 1522,
-    "muse-spark-open": 1522,
-    "gpt-5.6-terra-xhigh-codex-harness": 1520,
+    "gpt-5.6-terra-xhigh-codex-harness": 1521,
     "gpt-5.6-luna-xhigh-codex-harness": 1520,
-    "seed2.1-pro": 1518,
+    "seed2.1-pro": 1517,
     "qwen3.7-max": 1516,
     "gpt-5.5-xhigh-codex-harness": 1512,
     "kimi-k2.6": 1509,
@@ -212,10 +213,10 @@
     "hy3": 1508,
     "gemini-3.5-flash-high": 1500,
     "gemini-3.5-flash": 1500,
-    "claude-opus-4.5-high-32k": 1493,
+    "claude-opus-4.5-high-32k": 1494,
     "gemini-3.5-flash-medium": 1491,
-    "gpt-5.5-high-codex-harness": 1487,
     "spark-x2.6": 1487,
+    "gpt-5.5-high-codex-harness": 1487,
     "minimax-m3": 1484,
     "qwen3.6-max": 1482,
     "mimo-v2.5-pro": 1479,
@@ -225,7 +226,7 @@
     "deepseek-v4-pro": 1464,
     "qwen3.6-plus": 1462,
     "gpt-5.4-high-codex-harness": 1462,
-    "gpt-5.5-codex-harness": 1455,
+    "gpt-5.5-codex-harness": 1456,
     "gemini-3.1-pro": 1447,
     "gpt-5.4-medium-codex-harness": 1442,
     "gemini-3-pro": 1441,
@@ -239,13 +240,13 @@
     "gemini-3.5-flash-lite": 1434,
     "deepseek-v4-flash-preview-high": 1431,
     "gpt-5.2": 1419,
-    "gpt-5-medium": 1417,
-    "gpt-5": 1417,
+    "gpt-5-medium": 1418,
+    "gpt-5": 1418,
     "inkling": 1414,
     "inkling-small": 1408,
-    "gpt-5.3-codex-codex-harness": 1406,
+    "gpt-5.3-codex-codex-harness": 1407,
     "kimi-k2.5-instant": 1405,
-    "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4": 1402,
+    "nvidia-nemotron-3.5-super-vl-120b-a12b-nvfp4": 1403,
     "qwen3.5-397b-a17b": 1400,
     "gpt-5.4": 1399,
     "minimax-m2.7": 1398,
@@ -254,7 +255,7 @@
     "gpt-5.1-medium": 1397,
     "gpt-5.1": 1397,
     "claude-sonnet-4.5-high-32k": 1394,
-    "claude-opus-4.1": 1390,
+    "claude-opus-4.1": 1391,
     "minimax-m2.5": 1386,
     "claude-sonnet-4.5": 1385,
     "gemini-3-flash-minimal": 1385,
@@ -264,18 +265,18 @@
     "solar-pro-4": 1369,
     "solar-pro4": 1369,
     "deepseek-v3.2-thinking": 1362,
-    "qwen3.5-122b-a10b": 1360,
-    "gemma-4-26b-a4b": 1358,
+    "qwen3.5-122b-a10b": 1361,
+    "gemma-4-26b-a4b": 1359,
     "grok-4.3": 1358,
-    "qwen3.5-27b": 1357,
-    "muse-glimmer": 1353,
+    "qwen3.5-27b": 1358,
+    "muse-glimmer": 1352,
     "laguna-m.1": 1351,
     "glm-4.6": 1342,
     "gpt-5.2-codex": 1339,
     "gpt-5.1-codex": 1338,
-    "mimo-v2-flash-non-thinking": 1331,
+    "mimo-v2-flash-non-thinking": 1332,
     "claude-haiku-4.5": 1330,
-    "deepseek-v3.2": 1325,
+    "deepseek-v3.2": 1326,
     "kimi-k2-thinking-turbo": 1322,
     "laguna-xs.2": 1303,
     "minimax-m2": 1299,
@@ -294,11 +295,11 @@
     "gemini-2.5-pro": 1227,
     "grok-4.1-thinking": 1216,
     "devstral-2": 1195,
-    "granite-4.1-8b": 1194,
+    "granite-4.1-8b": 1193,
     "mercury-2": 1170,
     "grok-code-fast-1": 1166,
-    "grok-4-fast-reasoning": 1158,
-    "devstral-medium-2507": 1072
+    "grok-4-fast-reasoning": 1159,
+    "devstral-medium-2507": 1074
   },
   "price": {
     "claude-fable-5": {
@@ -418,11 +419,11 @@
       "o": 0.6468
     },
     "deepseek-v4-pro": {
-      "i": 0.7877,
-      "o": 1.564
+      "i": 0.737,
+      "o": 1.5075
     },
     "deepseek-v4.1-flash": {
-      "i": 0.05,
+      "i": 0.12,
       "o": 0.48
     },
     "deepseek-v4.1-flash-1017:tee": {
@@ -502,16 +503,16 @@
       "o": 0.16
     },
     "gemma-3-4b-it": {
-      "i": 0.04,
-      "o": 0.05
+      "i": 0.05,
+      "o": 0.1
     },
     "gemma-4-26b-a4b-it": {
-      "i": 0.0445,
-      "o": 0.1633
+      "i": 0.09,
+      "o": 0.27
     },
     "gemma-4-26b-a4b-it:tee": {
-      "i": 0.045,
-      "o": 0.165
+      "i": 0.0433,
+      "o": 0.159
     },
     "gemma-4-31b-it": {
       "i": 0.2,
@@ -862,8 +863,8 @@
       "o": 0.24
     },
     "qwen3-235b-a22b-2507": {
-      "i": 0.14,
-      "o": 0.8
+      "i": 0.09,
+      "o": 0.55
     },
     "qwen3-30b-a3b": {
       "i": 0.12,
@@ -882,8 +883,8 @@
       "o": 1.0
     },
     "qwen3-coder-30b-a3b-instruct": {
-      "i": 0.07,
-      "o": 0.28
+      "i": 0.15,
+      "o": 0.6
     },
     "qwen3-coder-flash": {
       "i": 0.195,
@@ -946,11 +947,11 @@
       "o": 1.8
     },
     "qwen3.6-27b": {
-      "i": 0.25,
+      "i": 0.249,
       "o": 2.43
     },
     "qwen3.6-27b:tee": {
-      "i": 0.25,
+      "i": 0.249,
       "o": 2.43
     },
     "qwen3.6-35b-a3b": {
@@ -1006,8 +1007,8 @@
       "o": 0.47
     },
     "qwen4-35b-a3b": {
-      "i": 0.06,
-      "o": 0.36
+      "i": 0.024,
+      "o": 0.144
     },
     "qwen4-35b-a3b:tee": {
       "i": 0.039,
@@ -1058,12 +1059,12 @@
       "o": 4.05
     },
     "inkling-2-mini": {
-      "i": 0.0248,
-      "o": 0.099
+      "i": 0.06,
+      "o": 0.24
     },
     "inkling-2-mini:tee": {
-      "i": 0.025,
-      "o": 0.1
+      "i": 0.0241,
+      "o": 0.0965
     },
     "inkling-2-small": {
       "i": 0.15,
@@ -1162,12 +1163,12 @@
       "o": 4.0
     },
     "glm-5.1": {
-      "i": 0.8498,
-      "o": 2.6708
+      "i": 0.9394,
+      "o": 2.9524
     },
     "glm-5.1:tee": {
-      "i": 0.85,
-      "o": 2.75
+      "i": 0.94,
+      "o": 2.95
     },
     "glm-5.2": {
       "i": 0.007,
@@ -1178,8 +1179,8 @@
       "o": 1.4
     },
     "glm-5.3-flash": {
-      "i": 0.0399,
-      "o": 0.0784
+      "i": 0.042,
+      "o": 0.184
     },
     "glm-5.3-flash:tee": {
       "i": 0.08,
@@ -1207,22 +1208,18 @@
     }
   },
   "_meta": {
-    "leaderboard_date": "2026-12-04",
-    "models_fetched_at": "2026-12-08T16:44:30Z",
-    "leaving": {
-      "fast": {
-        "deepseek/deepseek-v4-flash": 2
-      }
-    },
+    "leaderboard_date": "2026-12-08",
+    "models_fetched_at": "2026-12-09T18:58:40Z",
+    "leaving": {},
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-12-08T16:44:32Z",
-    "run_id": "48109633459",
+    "generated_at": "2026-12-09T18:58:41Z",
+    "run_id": "48380259544",
     "counts": {
       "best": 8,
       "value": 14,
       "fast": 10,
-      "rank": 204,
+      "rank": 205,
       "price": 226,
       "selectable": 4,
       "premium": 0
