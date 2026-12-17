@@ -7,11 +7,10 @@
       "def": "anthropic/claude-sonnet-5.5",
       "models": [
         "anthropic/claude-sonnet-5.5",
-        "openai/gpt-6.2-sol",
         "openai/gpt-6.1-sol",
         "qwen/qwen4-max",
         "minimax/minimax-m4",
-        "thinkingmachines/inkling-2-small",
+        "meta/muse-ember-1.1",
         "xiaomi/mimo-v2.6-flash"
       ],
       "premium": [
@@ -20,8 +19,8 @@
         "anthropic/claude-fable-5.2",
         "openai/gpt-6.2-astra",
         "openai/gpt-6-astra",
-        "google/gemini-4-neon",
-        "google/gemini-4-carbon"
+        "google/gemini-4-carbon",
+        "google/gemini-4-neon"
       ]
     }
   },
@@ -94,6 +93,7 @@
       "thinkingmachines/inkling-2-small"
     ],
     "fast": [
+      "meta/muse-ember-1.1",
       "xiaomi/mimo-v2.6-flash",
       "xiaomi/mimo-v2.6-pro",
       "z-ai/glm-5.3",
@@ -102,8 +102,7 @@
       "z-ai/glm-5.2",
       "anthropic/claude-haiku-5.5",
       "qwen/qwen3.8-27b",
-      "google/gemini-3.7-flash",
-      "google/gemini-3.8-flash"
+      "google/gemini-3.7-flash"
     ]
   },
   "rank": {
@@ -426,8 +425,8 @@
       "o": 1.0
     },
     "deepseek-v3.2": {
-      "i": 0.28,
-      "o": 0.42
+      "i": 0.26,
+      "o": 0.38
     },
     "deepseek-v4-flash": {
       "i": 0.09,
@@ -438,8 +437,8 @@
       "o": 0.6468
     },
     "deepseek-v4-pro": {
-      "i": 0.8468,
-      "o": 1.5228
+      "i": 0.8882,
+      "o": 1.5082
     },
     "deepseek-v4.1-flash": {
       "i": 0.05,
@@ -594,8 +593,8 @@
       "o": 1.2
     },
     "minimax-m3.1-flash": {
-      "i": 0.075,
-      "o": 0.3
+      "i": 0.15,
+      "o": 0.6
     },
     "minimax-m4": {
       "i": 0.8,
@@ -674,7 +673,7 @@
       "o": 15.9
     },
     "kimi-k3.1-pro": {
-      "i": 0.21,
+      "i": 0.207,
       "o": 8.1
     },
     "gpt-4.1": {
@@ -914,12 +913,12 @@
       "o": 0.8
     },
     "qwen3-next-80b-a3b-instruct": {
-      "i": 0.09,
+      "i": 0.1,
       "o": 1.1
     },
     "qwen3-vl-235b-a22b-instruct": {
-      "i": 0.2,
-      "o": 0.88
+      "i": 0.21,
+      "o": 1.9
     },
     "qwen3-vl-30b-a3b-instruct": {
       "i": 0.15,
@@ -946,8 +945,8 @@
       "o": 0.75
     },
     "qwen3.5-397b-a17b": {
-      "i": 0.6,
-      "o": 3.6
+      "i": 0.45,
+      "o": 3.0
     },
     "qwen3.5-9b": {
       "i": 0.085,
@@ -1002,8 +1001,8 @@
       "o": 6.0
     },
     "qwen3.8-27b": {
-      "i": 0.035,
-      "o": 1.5
+      "i": 0.45,
+      "o": 3.0
     },
     "qwen3.8-27b:tee": {
       "i": 0.06,
@@ -1012,10 +1011,6 @@
     "qwen3.8-flash": {
       "i": 0.15,
       "o": 0.47
-    },
-    "qwen3.8-flash-next": {
-      "i": 0.15,
-      "o": 0.5
     },
     "qwen3.8-max-0902": {
       "i": 2.0,
@@ -1030,8 +1025,8 @@
       "o": 0.47
     },
     "qwen4-35b-a3b": {
-      "i": 0.024,
-      "o": 0.144
+      "i": 0.02,
+      "o": 0.15
     },
     "qwen4-35b-a3b:tee": {
       "i": 0.029,
@@ -1042,8 +1037,8 @@
       "o": 4.275
     },
     "beam-1.0-501b-a23b": {
-      "i": 0.3,
-      "o": 1.0
+      "i": 0.125,
+      "o": 0.4
     },
     "step-3.7-flash": {
       "i": 0.2,
@@ -1198,8 +1193,8 @@
       "o": 1.4
     },
     "glm-5.3-flash": {
-      "i": 0.074,
-      "o": 0.24
+      "i": 0.042,
+      "o": 0.184
     },
     "glm-5.3-flash:tee": {
       "i": 0.08,
@@ -1228,28 +1223,24 @@
   },
   "_meta": {
     "leaderboard_date": "2026-12-15",
-    "models_fetched_at": "2026-12-16T15:59:11Z",
+    "models_fetched_at": "2026-12-17T14:10:29Z",
     "leaving": {
       "value": {
-        "x-ai/grok-4.7": 1,
-        "thinkingmachines/inkling-2-small": 1
-      },
-      "fast": {
-        "google/gemini-3.7-flash": 1,
-        "google/gemini-3.8-flash": 2
+        "x-ai/grok-4.7": 2,
+        "thinkingmachines/inkling-2-small": 2
       }
     },
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-12-16T15:59:13Z",
-    "run_id": "49839751306",
+    "generated_at": "2026-12-17T14:10:31Z",
+    "run_id": "50044445315",
     "counts": {
       "best": 8,
       "value": 14,
       "fast": 10,
       "rank": 212,
-      "price": 226,
-      "selectable": 7,
+      "price": 225,
+      "selectable": 6,
       "premium": 7
     }
   }
