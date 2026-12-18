@@ -7,10 +7,10 @@
       "def": "anthropic/claude-sonnet-5.5",
       "models": [
         "anthropic/claude-sonnet-5.5",
+        "openai/gpt-6.2-sol",
         "openai/gpt-6.1-sol",
         "qwen/qwen4-max",
-        "minimax/minimax-m4",
-        "meta/muse-ember-1.1",
+        "thinkingmachines/inkling-2-small",
         "xiaomi/mimo-v2.6-flash"
       ],
       "premium": [
@@ -77,6 +77,7 @@
       "google/gemini-4-neon"
     ],
     "value": [
+      "openai/gpt-6.2-sol",
       "openai/gpt-6.1-sol",
       "qwen/qwen4-max",
       "minimax/minimax-m4",
@@ -89,11 +90,10 @@
       "qwen/qwen3.8-max-0902",
       "tencent/hy4",
       "meta/muse-spark-1.3",
-      "x-ai/grok-4.7",
-      "thinkingmachines/inkling-2-small"
+      "meta/muse-ember-1.1"
     ],
     "fast": [
-      "meta/muse-ember-1.1",
+      "thinkingmachines/inkling-2-small",
       "xiaomi/mimo-v2.6-flash",
       "xiaomi/mimo-v2.6-pro",
       "z-ai/glm-5.3",
@@ -437,7 +437,7 @@
       "o": 0.6468
     },
     "deepseek-v4-pro": {
-      "i": 0.8882,
+      "i": 0.8812,
       "o": 1.5082
     },
     "deepseek-v4.1-flash": {
@@ -447,6 +447,10 @@
     "deepseek-v4.1-flash-1017:tee": {
       "i": 0.3,
       "o": 1.2
+    },
+    "deepseek-v4.1-flash-1214:tee": {
+      "i": 0.55,
+      "o": 1.4
     },
     "gemini-2.5-flash-lite": {
       "i": 0.1,
@@ -508,6 +512,10 @@
       "i": 3.0,
       "o": 15.0
     },
+    "gemini-helium": {
+      "i": 1.5,
+      "o": 7.5
+    },
     "gemma-2-27b-it": {
       "i": 0.65,
       "o": 0.65
@@ -525,8 +533,8 @@
       "o": 0.1
     },
     "gemma-4-26b-a4b-it": {
-      "i": 0.09,
-      "o": 0.27
+      "i": 0.0562,
+      "o": 0.1688
     },
     "gemma-4-26b-a4b-it:tee": {
       "i": 0.032,
@@ -549,8 +557,8 @@
       "o": 0.35
     },
     "muse-glimmer-30b": {
-      "i": 0.13,
-      "o": 0.9
+      "i": 0.3,
+      "o": 1.2
     },
     "muse-spark-1.1": {
       "i": 1.25,
@@ -560,17 +568,9 @@
       "i": 1.25,
       "o": 4.25
     },
-    "muse-spark-1.2-contributor": {
-      "i": 0.1,
-      "o": 0.2
-    },
     "muse-spark-1.3": {
       "i": 1.25,
       "o": 4.25
-    },
-    "muse-spark-1.3-contributor": {
-      "i": 0.1,
-      "o": 0.2
     },
     "muse-spark-open": {
       "i": 1.25,
@@ -593,8 +593,8 @@
       "o": 1.2
     },
     "minimax-m3.1-flash": {
-      "i": 0.15,
-      "o": 0.6
+      "i": 0.075,
+      "o": 0.3
     },
     "minimax-m4": {
       "i": 0.8,
@@ -615,6 +615,14 @@
     "ministral-8b-2512": {
       "i": 0.15,
       "o": 0.15
+    },
+    "mistral-5-flash": {
+      "i": 0.084,
+      "o": 0.24
+    },
+    "mistral-5-nano": {
+      "i": 0.042,
+      "o": 0.12
     },
     "mistral-large-2512": {
       "i": 0.5,
@@ -675,6 +683,10 @@
     "kimi-k3.1-pro": {
       "i": 0.207,
       "o": 8.1
+    },
+    "kimi-k3:tee": {
+      "i": 1.85,
+      "o": 9.5
     },
     "gpt-4.1": {
       "i": 2.0,
@@ -937,8 +949,8 @@
       "o": 2.6
     },
     "qwen3.5-27b:tee": {
-      "i": 0.18,
-      "o": 1.5
+      "i": 0.225,
+      "o": 1.88
     },
     "qwen3.5-35b-a3b": {
       "i": 0.065,
@@ -949,8 +961,8 @@
       "o": 3.0
     },
     "qwen3.5-9b": {
-      "i": 0.085,
-      "o": 0.125
+      "i": 0.05,
+      "o": 0.073
     },
     "qwen3.5-flash-02-23": {
       "i": 0.065,
@@ -965,12 +977,12 @@
       "o": 1.8
     },
     "qwen3.6-27b": {
-      "i": 0.32,
+      "i": 0.45,
       "o": 3.2
     },
     "qwen3.6-27b:tee": {
-      "i": 0.249,
-      "o": 2.43
+      "i": 0.31,
+      "o": 3.04
     },
     "qwen3.6-35b-a3b": {
       "i": 0.12,
@@ -1001,12 +1013,12 @@
       "o": 6.0
     },
     "qwen3.8-27b": {
-      "i": 0.45,
-      "o": 3.0
+      "i": 0.04,
+      "o": 1.35
     },
     "qwen3.8-27b:tee": {
-      "i": 0.06,
-      "o": 1.25
+      "i": 0.075,
+      "o": 1.56
     },
     "qwen3.8-flash": {
       "i": 0.15,
@@ -1073,12 +1085,12 @@
       "o": 5.0
     },
     "inkling-2-mini": {
-      "i": 0.075,
-      "o": 0.3
+      "i": 0.0248,
+      "o": 0.099
     },
     "inkling-2-mini:tee": {
-      "i": 0.0241,
-      "o": 0.0965
+      "i": 0.06,
+      "o": 0.24
     },
     "inkling-2-small": {
       "i": 0.15,
@@ -1161,8 +1173,8 @@
       "o": 0.9
     },
     "glm-4.7": {
-      "i": 0.4,
-      "o": 1.75
+      "i": 0.6,
+      "o": 2.2
     },
     "glm-4.7-flash": {
       "i": 0.0605,
@@ -1223,23 +1235,18 @@
   },
   "_meta": {
     "leaderboard_date": "2026-12-15",
-    "models_fetched_at": "2026-12-17T14:10:29Z",
-    "leaving": {
-      "value": {
-        "x-ai/grok-4.7": 2,
-        "thinkingmachines/inkling-2-small": 2
-      }
-    },
+    "models_fetched_at": "2026-12-18T22:44:47Z",
+    "leaving": {},
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-12-17T14:10:31Z",
-    "run_id": "50044445315",
+    "generated_at": "2026-12-18T22:44:49Z",
+    "run_id": "50284414308",
     "counts": {
       "best": 8,
       "value": 14,
       "fast": 10,
       "rank": 212,
-      "price": 225,
+      "price": 228,
       "selectable": 6,
       "premium": 7
     }
