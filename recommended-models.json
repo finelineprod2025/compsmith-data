@@ -11,8 +11,8 @@
         "google/gemini-helium",
         "openai/gpt-6.2-sol",
         "openai/gpt-6.1-sol",
-        "thinkingmachines/inkling-2-small",
-        "xiaomi/mimo-v2.6-flash"
+        "meta/muse-ember-1.1",
+        "thinkingmachines/inkling-2-small"
       ],
       "premium": [
         "openai/gpt-6.3-astra",
@@ -90,10 +90,11 @@
       "moonshotai/kimi-k3.1-pro",
       "openai/gpt-6-sol",
       "qwen/qwen3.8-max-0902",
-      "tencent/hy4",
-      "meta/muse-ember-1.1"
+      "mistralai/mistral-5-flash",
+      "tencent/hy4"
     ],
     "fast": [
+      "meta/muse-ember-1.1",
       "thinkingmachines/inkling-2-small",
       "xiaomi/mimo-v2.6-flash",
       "xiaomi/mimo-v2.6-pro",
@@ -101,9 +102,8 @@
       "baidu/ernie-5.5-flash-preview",
       "z-ai/glm-5.3-flash",
       "z-ai/glm-5.2",
-      "anthropic/claude-haiku-5.5",
-      "qwen/qwen3.8-27b",
-      "google/gemini-3.7-flash"
+      "mistralai/mistral-5-nano",
+      "anthropic/claude-haiku-5.5"
     ]
   },
   "rank": {
@@ -453,8 +453,8 @@
       "o": 0.6468
     },
     "deepseek-v4-pro": {
-      "i": 0.786,
-      "o": 1.5652
+      "i": 0.7454,
+      "o": 1.5157
     },
     "deepseek-v4.1-flash": {
       "i": 0.13,
@@ -549,8 +549,8 @@
       "o": 0.1
     },
     "gemma-4-26b-a4b-it": {
-      "i": 0.075,
-      "o": 0.225
+      "i": 0.0638,
+      "o": 0.1913
     },
     "gemma-4-26b-a4b-it:tee": {
       "i": 0.032,
@@ -1255,20 +1255,12 @@
   },
   "_meta": {
     "leaderboard_date": "2026-12-21",
-    "models_fetched_at": "2026-12-23T18:11:53Z",
-    "leaving": {
-      "value": {
-        "meta/muse-ember-1.1": 2
-      },
-      "fast": {
-        "qwen/qwen3.8-27b": 2,
-        "google/gemini-3.7-flash": 2
-      }
-    },
+    "models_fetched_at": "2026-12-23T19:47:28Z",
+    "leaving": {},
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-12-23T18:11:55Z",
-    "run_id": "51403468307",
+    "generated_at": "2026-12-23T19:47:31Z",
+    "run_id": "51422769732",
     "counts": {
       "best": 8,
       "value": 14,
@@ -1277,6 +1269,34 @@
       "price": 231,
       "selectable": 7,
       "premium": 7
+    }
+  },
+  "roles": {
+    "everyday": {
+      "id": "anthropic/claude-sonnet-5.6",
+      "in": 2.0,
+      "out": 10.0
+    },
+    "expert": {
+      "id": "anthropic/claude-opus-5.6",
+      "in": 4.0,
+      "out": 20.0
+    },
+    "small": {
+      "id": "anthropic/claude-haiku-5.5",
+      "in": 0.1,
+      "out": 0.5,
+      "effort": "low"
+    },
+    "listening": {
+      "id": "google/gemini-3.8-flash",
+      "in": 0.825,
+      "out": 4.125
+    },
+    "claude_only": {
+      "id": "anthropic/claude-sonnet-5.6",
+      "in": 2.0,
+      "out": 10.0
     }
   }
 }
