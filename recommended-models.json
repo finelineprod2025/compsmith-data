@@ -116,6 +116,7 @@
     "claude-fable-5.2-xhigh": 1815,
     "claude-fable-5.2": 1815,
     "kimi-k3.2-flash-max": 1780,
+    "kimi-k3.2-flash": 1780,
     "gpt-6.2-astra-max": 1779,
     "gpt-6.2-astra": 1779,
     "claude-sonnet-5.5-xhigh": 1771,
@@ -446,6 +447,10 @@
       "i": 0.26,
       "o": 0.38
     },
+    "deepseek-v3.2:tee": {
+      "i": 1.42,
+      "o": 4.7
+    },
     "deepseek-v4-flash": {
       "i": 0.09,
       "o": 0.18
@@ -459,12 +464,12 @@
       "o": 1.5069
     },
     "deepseek-v4.1-flash": {
-      "i": 0.13,
-      "o": 0.59
+      "i": 0.05,
+      "o": 0.24
     },
     "deepseek-v4.1-flash-1017:tee": {
-      "i": 0.21,
-      "o": 1.1
+      "i": 0.3,
+      "o": 1.2
     },
     "deepseek-v4.1-flash-1214:tee": {
       "i": 0.21,
@@ -544,15 +549,15 @@
     },
     "gemma-3-27b-it": {
       "i": 0.08,
-      "o": 0.16
+      "o": 0.45
     },
     "gemma-3-4b-it": {
       "i": 0.05,
       "o": 0.1
     },
     "gemma-4-26b-a4b-it": {
-      "i": 0.075,
-      "o": 0.225
+      "i": 0.0562,
+      "o": 0.1688
     },
     "gemma-4-26b-a4b-it:tee": {
       "i": 0.032,
@@ -560,11 +565,11 @@
     },
     "gemma-4-31b-it": {
       "i": 0.069,
-      "o": 0.115
+      "o": 0.116
     },
     "gemma-4-31b-it:tee": {
-      "i": 0.096,
-      "o": 0.296
+      "i": 0.095,
+      "o": 0.29
     },
     "muse-ember": {
       "i": 0.1,
@@ -575,6 +580,10 @@
       "o": 0.35
     },
     "muse-glimmer-1.5": {
+      "i": 0.29,
+      "o": 1.2
+    },
+    "muse-glimmer-1.5:tee": {
       "i": 0.3,
       "o": 1.2
     },
@@ -662,6 +671,10 @@
       "i": 0.029,
       "o": 0.03
     },
+    "mistral-nemo:tee": {
+      "i": 0.03,
+      "o": 0.03
+    },
     "mistral-small-24b-instruct-2501": {
       "i": 0.05,
       "o": 0.08
@@ -707,12 +720,12 @@
       "o": 8.0
     },
     "kimi-k3.1-pro:tee": {
-      "i": 4.0,
-      "o": 20.0
+      "i": 2.7,
+      "o": 13.5
     },
-    "kimi-k3:tee": {
-      "i": 2.3,
-      "o": 12.0
+    "kimi-k3.2-flash": {
+      "i": 0.3,
+      "o": 1.2
     },
     "gpt-4.1": {
       "i": 2.0,
@@ -890,6 +903,10 @@
       "i": 0.09,
       "o": 0.36
     },
+    "gpt-oss-120b:tee": {
+      "i": 0.12,
+      "o": 0.5
+    },
     "gpt-oss-20b": {
       "i": 0.03,
       "o": 0.13
@@ -927,8 +944,12 @@
       "o": 0.5
     },
     "qwen3-30b-a3b-instruct-2507": {
-      "i": 0.1,
+      "i": 0.09,
       "o": 0.3
+    },
+    "qwen3-30b-a3b-instruct-2507:tee": {
+      "i": 0.1,
+      "o": 0.32
     },
     "qwen3-32b": {
       "i": 0.08,
@@ -950,6 +971,10 @@
       "i": 0.12,
       "o": 0.8
     },
+    "qwen3-coder-next:tee": {
+      "i": 0.11,
+      "o": 0.8
+    },
     "qwen3-next-80b-a3b-instruct": {
       "i": 0.09,
       "o": 1.1
@@ -961,6 +986,10 @@
     "qwen3-vl-30b-a3b-instruct": {
       "i": 0.15,
       "o": 0.6
+    },
+    "qwen3-vl-30b-a3b-instruct:tee": {
+      "i": 0.17,
+      "o": 0.65
     },
     "qwen3-vl-8b-instruct": {
       "i": 0.25,
@@ -983,8 +1012,8 @@
       "o": 1.0
     },
     "qwen3.5-397b-a17b": {
-      "i": 0.45,
-      "o": 3.0
+      "i": 0.5,
+      "o": 3.6
     },
     "qwen3.5-9b": {
       "i": 0.085,
@@ -1039,8 +1068,8 @@
       "o": 6.0
     },
     "qwen3.8-27b": {
-      "i": 0.06,
-      "o": 1.96
+      "i": 0.04,
+      "o": 2.3
     },
     "qwen3.8-27b:tee": {
       "i": 0.04,
@@ -1109,6 +1138,10 @@
     "hy4.1-flash": {
       "i": 0.035,
       "o": 0.1405
+    },
+    "hy4.1-flash:tee": {
+      "i": 0.6,
+      "o": 2.4
     },
     "inkling": {
       "i": 1.2,
@@ -1207,12 +1240,12 @@
       "o": 1.92
     },
     "glm-5.1": {
-      "i": 0.966,
-      "o": 3.036
+      "i": 1.95,
+      "o": 6.2
     },
     "glm-5.1:tee": {
-      "i": 1.25,
-      "o": 4.0
+      "i": 1.95,
+      "o": 6.2
     },
     "glm-5.2": {
       "i": 0.62,
@@ -1257,25 +1290,29 @@
   },
   "_meta": {
     "leaderboard_date": "2026-12-23",
-    "models_fetched_at": "2026-12-25T12:14:31Z",
+    "models_fetched_at": "2026-12-27T11:48:15Z",
     "leaving": {
       "best": {
-        "google/gemini-4-carbon": 1
+        "google/gemini-4-neon": 1,
+        "google/gemini-4-carbon": 2
       },
       "value": {
-        "tencent/hy4": 1
+        "tencent/hy4": 2
+      },
+      "fast": {
+        "anthropic/claude-haiku-5.5": 1
       }
     },
     "source": "live",
     "provisional": false,
-    "generated_at": "2026-12-25T12:14:33Z",
-    "run_id": "51783324435",
+    "generated_at": "2026-12-27T11:48:18Z",
+    "run_id": "52103876264",
     "counts": {
       "best": 8,
       "value": 14,
       "fast": 10,
-      "rank": 221,
-      "price": 231,
+      "rank": 222,
+      "price": 239,
       "selectable": 7,
       "premium": 7
     }
